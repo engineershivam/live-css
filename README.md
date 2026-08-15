@@ -15,4 +15,4 @@ Click on the CSS Tester and write the css in the tab and css will refelect on th
 - Click on Load Unpackage
 - Choose the folder 
 
-> **Note:** If you Download zip file the extract the zip file and then selelect folder
+> **Note:** If you Download zip file the extract then zip file and then selelect folder
